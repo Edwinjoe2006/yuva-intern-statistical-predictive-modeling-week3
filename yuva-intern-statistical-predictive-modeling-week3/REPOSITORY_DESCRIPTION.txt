@@ -1,0 +1,1 @@
+Week 3 R Data Analyst Internship project focused on hypothesis testing, statistical analysis, logistic regression, cross-validation, model diagnostics, and predictive performance evaluation.
